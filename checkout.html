@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+</head>
+<body>
+  <h1>Checkout</h1>
+  <form id="checkoutForm">
+    <input type="text" placeholder="Nome" required>
+    <input type="text" placeholder="Cartão de Crédito" required>
+    <button type="submit">Finalizar Compra</button>
+  </form>
+
+  <script>
+    document.getElementById('checkoutForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Compra finalizada!');
+    });
+  </script>
+</body>
+</html>
