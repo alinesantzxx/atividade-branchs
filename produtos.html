@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Produtos</title>
+</head>
+<body>
+  <h1>Produtos</h1>
+  <ul id="listaProdutos">
+    <li>Produto A</li>
+    <li>Produto B</li>
+    <li>Produto C</li>
+  </ul>
+
+  <script>
+    const filtro = prompt('Filtrar produtos por letra inicial (ex: P)');
+    const produtos = document.querySelectorAll('#listaProdutos li');
+    produtos.forEach(p => {
+      if (!p.textContent.startsWith(filtro)) p.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
